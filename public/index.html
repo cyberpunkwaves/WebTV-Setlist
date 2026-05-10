@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebTV-Setlist</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      transition: background-image 1s ease-in-out;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="carousel" class="carousel"></div>
+
+  <div class="video-container" id="videoContainer" style="display:none;">
+    <video id="player" controls controlslist="nofullscreen" style="display:none;"></video>
+
+    <div class="subtitle-wrapper" id="subtitleWrapper"></div>
+  </div>
+
+   <div id="videoControls" style="display:none; text-align:center; margin-top:10px;">
+    <button onclick="showSubtitleOverlay()">Subtitle</button>
+    <button onclick="enterFullscreen()">Fullscreen</button>
+  </div>
+
+  <div id="subtitleOverlay" class="overlay"></div>
+
+  <script src="webtv.js"></script>
+
+</body>
+</html>
